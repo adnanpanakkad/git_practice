@@ -8,7 +8,7 @@ class Animal {
 // Derived class inheriting from Animal
 class Mammal extends Animal {
   void breathe() {
-    print('Breathing...');
+    print('Breathing heavily...');
   }
 }
 
